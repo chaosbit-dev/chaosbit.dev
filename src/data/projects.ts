@@ -37,6 +37,13 @@ export const PROJECTS: Project[] = [
 			'An MCP server for Home Assistant. Read states, history and cameras, control devices, and manage the registry behind fail-closed write gates.',
 		tags: ['MCP', 'Python', 'Home Assistant'],
 	},
+	{
+		name: 'ledger-mcp',
+		repo: 'https://github.com/chaosbit-dev/ledger-mcp',
+		summary:
+			'A read-only MCP server for the ledger that parallel Claude Code sessions coordinate through. See who holds which claim, which threads are open and which sessions are live, without a shell.',
+		tags: ['MCP', 'Python', 'Agent coordination'],
+	},
 ];
 
 export const ORG_URL = 'https://github.com/chaosbit-dev';
